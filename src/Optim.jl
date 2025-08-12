@@ -98,6 +98,8 @@ export optimize,
     GradientDescent,
     BFGS,
     LBFGS,
+    SSBFGS,
+    SSBroyden,
 
     ### Conjugate gradient
     ConjugateGradient,
@@ -160,6 +162,8 @@ include("multivariate/solvers/zeroth_order/particle_swarm.jl")
 include("multivariate/solvers/first_order/gradient_descent.jl")
 include("multivariate/solvers/first_order/bfgs.jl")
 include("multivariate/solvers/first_order/l_bfgs.jl")
+include("multivariate/solvers/first_order/ssbfgs.jl")
+include("multivariate/solvers/first_order/ssbroyden.jl")
 
 ## Acceleration methods
 include("multivariate/solvers/first_order/adamax.jl")
